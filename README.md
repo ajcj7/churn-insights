@@ -7,6 +7,25 @@ who to call this week, and a box where a manager can ask questions in plain Engl
 100% free and open-source: runs in **Google Colab** and deploys to **Streamlit Community Cloud**.
 No paid APIs, no API keys, no LLM calls, no downloads at runtime.
 
+### 🔗 Live demo: https://churn-insights-esalkgupjjlbppcjnw2bar.streamlit.app/
+
+> The app may take a few seconds to wake up if it has been idle (free Streamlit hosting).
+> On first launch it builds the data and model automatically.
+
+## Dashboard preview
+
+**Executive summary**
+
+![Executive summary](docs/images/executive-summary.png)
+
+**Churn drivers**
+
+![Churn drivers](docs/images/churn-drivers.png)
+
+**Ask your data (plain English to SQL)**
+
+![Ask your data](docs/images/ask-your-data.png)
+
 > New to this? Start with [docs/BEGINNER_GUIDE.md](docs/BEGINNER_GUIDE.md): plain-English
 > explanation, click-by-click Colab and deployment steps, glossary and interview talking points.
 
@@ -99,6 +118,7 @@ streamlit run streamlit_app.py   # dashboard
 2. On <https://share.streamlit.io> → **Create app** → choose the repo, main file `streamlit_app.py` → **Deploy**.
 3. No manual steps: on first launch the app generates data, builds the DB and trains the model
    (`st.cache_resource`), then caches query results per build (`st.cache_data`).
+4. This project is deployed at the live demo link above.
 
 ### Use your own data
 Put CSVs in `data/raw/` (delete the generated synthetic files first), then click
