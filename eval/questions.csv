@@ -1,0 +1,31 @@
+question,expected_template,expected_params
+how much money did we make in 2024,total_revenue,year=2024
+show me revenue for each month in 2023,revenue_by_month,year=2023
+which product categories earn the most,revenue_by_category,
+sales by city,revenue_by_city,
+top 5 customers in Mumbai,top_customers,limit=5;city=Mumbai
+who are the 3 biggest spenders,top_customers,limit=3
+rank product categories by sales,category_ranking,
+how many orders did we receive every month,orders_by_month,
+what's the average order value trend,aov_by_month,
+average basket size in each city,aov_by_city,
+which category has the highest average order value,aov_by_category,
+what percent of customers churned,churn_rate_overall,
+churn rate in Delhi,churn_rate_overall,city=Delhi
+which cities have the highest churn,churn_by_city,
+churn by customer segment,churn_by_segment,
+which marketing channel has the worst churn,churn_by_channel,
+do discounts boost order value,discount_impact,
+are coupon users more likely to leave,discount_vs_churn,
+show cohort retention for customers who joined in 2023,cohort_retention,year=2023
+how many new customers did we get each month,new_customers_by_month,
+break down customers by rfm segment,rfm_segments,
+list 10 customers most likely to churn,at_risk_customers,limit=10
+does delivery time affect churn,delivery_vs_churn,
+average rating by city,review_by_city,
+what fraction of buyers order more than once,repeat_purchase_rate,
+which payment options do customers use most,payment_method_mix,
+what was our best month for revenue in 2024,peak_months,year=2024
+electronics revenue in March 2024,total_revenue,category=Electronics;year=2024;month=03
+what is the weather tomorrow,NONE,
+tell me a joke,NONE,

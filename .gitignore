@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Generated artifacts (the app rebuilds them automatically on first launch)
+data/analytics.db
+data/*.building
+data/model.joblib
+data/metrics.json
+data/pipeline_meta.json
+data/raw/*.csv
+data/raw/SYNTHETIC_DATA.txt
+eval/results.json
+
+# Secrets (this project needs none, keep it that way)
+.streamlit/secrets.toml
+.env
